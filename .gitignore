@@ -1,0 +1,17 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies
+node_modules/
+venv/
+
+# Environment Variables
+.env
+
+# Test Files
+test.txt
+
+# Local Artifacts
+Capture.PNG

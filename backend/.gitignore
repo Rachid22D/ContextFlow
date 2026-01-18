@@ -1,0 +1,19 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+venv/
+env/
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Media
+media/
+
+# Logs
+*.log

@@ -1,0 +1,21 @@
+{
+  "name": "contextflow-desktop",
+  "version": "1.0.0",
+  "description": "> A privacy-focused workspace restoration tool.",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "electron:dev": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^40.0.0"
+  },
+  "dependencies": {
+    "active-win": "^8.2.1"
+  }
+}
